@@ -1,1 +1,2 @@
-This is the wiki for cw1 co542 made by brandon farrell 100187909
+Brandon Farrell
+100187909
