@@ -21,4 +21,3 @@ The playlist after creating the new unique song. You can see it goes from 1 to 1
 
 In this test, it prints a select number of songs based on the number of plays they have and since the song “24 hour cinderella” was deleted it is no longer in the list of potential songs to be selected for the playlist of the selected number of plays newly created.
 
-![Design use case](https://user-images.githubusercontent.com/114222418/201328832-bfa0075e-7f18-4f43-99a7-0d8c0f6a6f2d.png)
